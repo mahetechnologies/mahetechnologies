@@ -1,7 +1,5 @@
+<img width="1493" height="640" alt="Gemini_Generated_Image_9147eaadc40a58f3" src="https://github.com/user-attachments/assets/4bd9d4e6-6613-4f86-965f-27464105140d" />
 
-
-<h1 align="center">Mahe Technologies Pvt. Ltd.</h1>
-<p align="center"><b>Technology, Creativity & Digital Marketing for Business Growth.</b></p>
 <p align="center">
   <a href="https://www.mahetechnologies.in/">Website</a> ·
   <a href="https://www.behance.net/mahetechnologies">Portfolio</a> ·
