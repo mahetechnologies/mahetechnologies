@@ -1,4 +1,5 @@
-<img width="1493" height="640" alt="Gemini_Generated_Image_9147eaadc40a58f3" src="https://github.com/user-attachments/assets/4bd9d4e6-6613-4f86-965f-27464105140d" />
+<img width="1493" height="640" alt="mahe_banner_clean" src="https://github.com/user-attachments/assets/59776acf-ad4d-4ff3-8cdc-681973406492" />
+
 
 <p align="center">
   <a href="https://www.mahetechnologies.in/">Website</a> ·
@@ -24,7 +25,7 @@ Our dedicated team of developers, designers, and marketing professionals works w
 | Custom PHP development | UI/UX design | Content marketing |
 | Shopify & WooCommerce | Marketing creatives | Local SEO |
 | Web applications | Figma design | Online brand promotion |
-| Mobile applications | Print & digital design | |
+| Mobile applications | Print & digital design | Google Business Profile |
 
 ## 💻 Technologies & Tools
 
