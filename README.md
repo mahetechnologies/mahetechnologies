@@ -50,9 +50,9 @@ We have delivered digital projects across multiple industries, helping businesse
 | Project | Category | Live Demo |
 |---|---|---|
 | A2Z Tutorials | Education / Tutoring | [View Project](https://www.a2ztutorials.co.uk/) |
-| Fitness Gym | Fitness / Business Website | [View Portfolio](https://www.mahetechnologies.in/) |
-| Simon's Pest Prevention | Service Website | [View Portfolio](https://www.mahetechnologies.in/) |
-| Tint Warriors | Automotive Website | [View Portfolio](https://www.mahetechnologies.in/) |
+| Sokhi Builders | Construction / Building Services | [Visit Site](https://sokhibuilders.co.uk/) |
+| Tint Warriors | Automotive / Window Tinting | [Visit Site](https://tintwarriorsadelaide.com.au/) |
+EcoFuture Cleaning | Cleaning Services | [Visit Site](https://ecofuturecleaning.co.uk/) |
 
 ### 🎨 Logo & Graphic Design
 
