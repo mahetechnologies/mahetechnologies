@@ -47,7 +47,7 @@ We have delivered digital projects across multiple industries, helping businesse
 
 ### 🌐 Web Development & Design
 
-| Project | Category | Live Demo |
+| Project | Category | Website |
 |---|---|---|
 | A2Z Tutorials | Education / Tutoring | [Visit Site](https://a2ztutorials.co.uk/) |
 | Sokhi Builders | Construction / Building Services | [Visit Site](https://sokhibuilders.co.uk/) |
