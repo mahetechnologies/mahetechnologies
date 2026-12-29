@@ -76,6 +76,17 @@ We focus on improving online visibility, reaching relevant audiences, and suppor
 - Logo & graphic design projects: 500+
 - Digital marketing & SEO clients: 250+
 
+## 📊 Our Experience & Achievements
+
+- 🗓️ Founded in 2016, with 10+ years of industry experience
+- 🌐 400+ websites designed and developed
+- 🎨 600+ logo & graphic design projects completed
+- 📈 350+ SEO & digital marketing clients served
+
+## 🇬🇧 Our Sister Company
+
+**[Business Designz UK](https://businessdesignz.uk/)** is the sister company of Mahe Technologies, offering digital services to businesses.
+
 ## 🤝 Connect With Us
 
 [Website](https://www.mahetechnologies.in/) · [LinkedIn](https://www.linkedin.com/company/mahe-technologies-private-limited) · [Behance](https://www.behance.net/mahetechnologies) · [WhatsApp](https://wa.me/919051391761)
