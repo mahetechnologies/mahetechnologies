@@ -30,20 +30,29 @@ Our dedicated team of developers, designers, and marketing professionals works w
 
 ## 💻 Technologies & Tools
 
+## 💻 Technologies & Tools
+
+### 🌐 Web Development & E-commerce
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?logo=shopify&logoColor=white)
 ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?logo=woocommerce&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+
+### 🎨 Frontend & UI/UX Design
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
-MySQL
-Google Analytics
-Search Console
-SEO tools
+
+### 📈 SEO & Digital Marketing
+![Google Analytics](https://img.shields.io/badge/Google%20Analytics-E37400?logo=googleanalytics&logoColor=white)
+![Google Search Console](https://img.shields.io/badge/Search%20Console-458CF5?logo=google&logoColor=white)
+![SEO](https://img.shields.io/badge/SEO-0F9D58?logo=google&logoColor=white)
+
+**Our Expertise:** Website Development | E-commerce Solutions | UI/UX Design | SEO | Google Business Profile Optimisation | Digital Marketing
 
 ## 🚀 Our Work
 
