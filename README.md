@@ -49,7 +49,7 @@ We have delivered digital projects across multiple industries, helping businesse
 
 | Project | Category | Live Demo |
 |---|---|---|
-| A2Z Tutorials | Education / Tutoring | [View Project](https://www.a2ztutorials.co.uk/) |
+| A2Z Tutorials | Education / Tutoring | [Visit Site](https://a2ztutorials.co.uk/) |
 | Sokhi Builders | Construction / Building Services | [Visit Site](https://sokhibuilders.co.uk/) |
 | Tint Warriors | Automotive / Window Tinting | [Visit Site](https://tintwarriorsadelaide.com.au/) |
 EcoFuture Cleaning | Cleaning Services | [Visit Site](https://ecofuturecleaning.co.uk/) |
