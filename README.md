@@ -51,7 +51,7 @@ Our dedicated team of developers, designers, and marketing professionals works w
 
 **Our Expertise:** Website Development | E-commerce Solutions | UI/UX Design | SEO | Google Business Profile Optimisation | Digital Marketing
 
-## 🚀 Our Work
+## 🚀 Featured Projects
 
 We have delivered digital projects across multiple industries, helping businesses establish and improve their online presence.
 
