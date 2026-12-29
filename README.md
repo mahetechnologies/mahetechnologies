@@ -68,14 +68,6 @@ We focus on improving online visibility, reaching relevant audiences, and suppor
 
 → [Explore Our Website](https://www.mahetechnologies.in/)
 
-## 📊 Our Experience
-
-- Founded: 2016
-- Industry experience: 10+ years
-- Websites delivered: 200+
-- Logo & graphic design projects: 500+
-- Digital marketing & SEO clients: 250+
-
 ## 📊 Our Experience & Achievements
 
 - 🗓️ Founded in 2016, with 10+ years of industry experience
