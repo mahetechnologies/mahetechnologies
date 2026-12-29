@@ -53,6 +53,7 @@ We have delivered digital projects across multiple industries, helping businesse
 | Sokhi Builders | Construction / Building Services | [Visit Site](https://sokhibuilders.co.uk/) |
 | Tint Warriors | Automotive / Window Tinting | [Visit Site](https://tintwarriorsadelaide.com.au/) |
 EcoFuture Cleaning | Cleaning Services | [Visit Site](https://ecofuturecleaning.co.uk/) |
+| PPG Training | Paragliding & Paramotor Training | [Visit Site](https://ppgtraining.co.uk/) |
 
 ### 🎨 Logo & Graphic Design
 
