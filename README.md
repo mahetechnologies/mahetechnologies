@@ -49,7 +49,6 @@ Our dedicated team of developers, designers, and marketing professionals works w
 ![Google Search Console](https://img.shields.io/badge/Search%20Console-458CF5?logo=google&logoColor=white)
 ![SEO](https://img.shields.io/badge/SEO-0F9D58?logo=google&logoColor=white)
 
-**Our Expertise:** Website Development | E-commerce Solutions | UI/UX Design | SEO | Google Business Profile Optimisation | Digital Marketing
 
 ## 🚀 Featured Projects
 
