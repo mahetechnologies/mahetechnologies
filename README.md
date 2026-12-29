@@ -30,8 +30,6 @@ Our dedicated team of developers, designers, and marketing professionals works w
 
 ## 💻 Technologies & Tools
 
-## 💻 Technologies & Tools
-
 ### 🌐 Web Development & E-commerce
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?logo=shopify&logoColor=white)
