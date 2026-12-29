@@ -1,4 +1,4 @@
-# Mahe Technologies Pvt. Ltd.
+
 
 <h1 align="center">Mahe Technologies Pvt. Ltd.</h1>
 <p align="center"><b>Technology, Creativity & Digital Marketing for Business Growth.</b></p>
@@ -78,4 +78,4 @@ We focus on improving online visibility, reaching relevant audiences, and suppor
 
 ## 🤝 Connect With Us
 
-[![Website](https://img.shields.io/badge/Website-Mahe_Technologies-0A66C2)](https://www.ma
+[Website](https://www.mahetechnologies.in/) · [LinkedIn](https://www.linkedin.com/company/mahe-technologies-private-limited) · [Behance](https://www.behance.net/mahetechnologies) · [WhatsApp](https://wa.me/919051391761)
