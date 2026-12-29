@@ -15,7 +15,7 @@ Mahe Technologies Pvt. Ltd. is an India-based IT and digital solutions company f
 
 Our dedicated team of developers, designers, and marketing professionals works with clients across the globe to deliver practical, reliable, and business-focused digital solutions.
 
-## 🛠 What We Do
+## 🛠 Our Expertise
 
 | Web Development | Creative Design | Digital Marketing |
 |---|---|---|
