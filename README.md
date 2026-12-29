@@ -1,16 +1,81 @@
-## Hi there 👋
+# Mahe Technologies Pvt. Ltd.
 
-<!--
-**mahetechnologies/mahetechnologies** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Mahe Technologies Pvt. Ltd.</h1>
+<p align="center"><b>Technology, Creativity & Digital Marketing for Business Growth.</b></p>
+<p align="center">
+  <a href="https://www.mahetechnologies.in/">Website</a> ·
+  <a href="https://www.behance.net/mahetechnologies">Portfolio</a> ·
+  <a href="https://www.mahetechnologies.in/blog.php">Blog</a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👋 About Us
+
+Mahe Technologies Pvt. Ltd. is an India-based IT and digital solutions company founded in 2016. With over 10 years of industry experience, we help businesses build a strong digital presence through professional web development, creative design, and results-focused digital marketing.
+
+Our dedicated team of developers, designers, and marketing professionals works with clients across the globe to deliver practical, reliable, and business-focused digital solutions.
+
+## 🛠 What We Do
+
+| Web Development | Creative Design | Digital Marketing |
+|---|---|---|
+| Business websites | Logo design | Search Engine Optimization (SEO) |
+| WordPress development | Brand identity | Google Ads & PPC |
+| E-commerce development | Graphic design | Social media marketing |
+| Custom PHP development | UI/UX design | Content marketing |
+| Shopify & WooCommerce | Marketing creatives | Local SEO |
+| Web applications | Figma design | Online brand promotion |
+| Mobile applications | Print & digital design | |
+
+## 💻 Technologies & Tools
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?logo=shopify&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?logo=woocommerce&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
+
+## 🚀 Our Work
+
+We have delivered digital projects across multiple industries, helping businesses establish and improve their online presence.
+
+### 🌐 Web Development & Design
+
+| Project | Category | Live Demo |
+|---|---|---|
+| A2Z Tutorials | Education / Tutoring | [View Project](https://www.a2ztutorials.co.uk/) |
+| Fitness Gym | Fitness / Business Website | [View Portfolio](https://www.mahetechnologies.in/) |
+| Simon's Pest Prevention | Service Website | [View Portfolio](https://www.mahetechnologies.in/) |
+| Tint Warriors | Automotive Website | [View Portfolio](https://www.mahetechnologies.in/) |
+
+### 🎨 Logo & Graphic Design
+
+We create professional logos, brand identities, marketing materials, social media graphics, and visual assets that help businesses communicate their brand effectively.
+
+→ [Explore Our Portfolio](https://www.behance.net/mahetechnologies)
+
+### 📈 Digital Marketing & SEO
+
+Our digital marketing services include SEO, local SEO, Google Business Profile optimisation, PPC advertising, and social media marketing.
+
+We focus on improving online visibility, reaching relevant audiences, and supporting sustainable business growth.
+
+→ [Explore Our Website](https://www.mahetechnologies.in/)
+
+## 📊 Our Experience
+
+- Founded: 2016
+- Industry experience: 10+ years
+- Websites delivered: 200+
+- Logo & graphic design projects: 500+
+- Digital marketing & SEO clients: 250+
+
+## 🤝 Connect With Us
+
+[![Website](https://img.shields.io/badge/Website-Mahe_Technologies-0A66C2)](https://www.ma
